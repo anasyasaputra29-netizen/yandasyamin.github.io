@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ananda Syamin Saputra — Elegant Vibrant Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --navy:#0f172a;
+  --slate:#1e293b;
+  --gold:#f59e0b;
+  --teal:#14b8a6;
+  --text:#e2e8f0;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--navy);
+  color:var(--text);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+/* Subtle dot texture */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size:20px 20px;
+  pointer-events:none;
+  z-index:0;
+}
+
+/* Sections */
+section{
+  padding:100px 20px;
+  position:relative;
+  z-index:1;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+h1,h2,h3{
+  font-family:'Playfair Display',serif;
+  letter-spacing:1px;
+}
+
+h2{
+  font-size:2.2rem;
+  margin-bottom:40px;
+  text-align:center;
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(135deg,#0f172a 0%,#1e293b 60%,#0f172a 100%);
+  position:relative;
+  overflow:hidden;
+}
+
+.hero::after{
+  content:"";
+  position:absolute;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle,var(--teal),transparent 70%);
+  top:-150px;
+  right:-150px;
+  opacity:.15;
+}
+
+.hero h1{
+  font-size:3rem;
+  animation:pulse 3s infinite;
+}
+
+.hero p{
+  margin-top:20px;
+  color:#cbd5e1;
+  max-width:600px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+@keyframes pulse{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.05)}
+}
+
+/* Cards & Accordion */
+details{
+  background:var(--slate);
+  margin-bottom:20px;
+  padding:20px;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+  transition:.4s ease;
+}
+
+details:hover{
+  transform:translateY(-6px) scale(1.02);
+  box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+summary{
+  cursor:pointer;
+  font-weight:600;
+  font-size:1.1rem;
+  color:var(--gold);
+  outline:none;
+}
+
+details[open] summary{
+  color:var(--teal);
+}
+
+/* Social */
+.social-links{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin-top:30px;
+}
+
+.social-links a{
+  width:50px;
+  height:50px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--slate);
+  border-radius:50%;
+  transition:.3s;
+  box-shadow:0 8px 20px rgba(0,0,0,.5);
+}
+
+.social-links a:hover{
+  transform:translateY(-5px) scale(1.1);
+  background:var(--gold);
+}
+
+.social-links svg{
+  width:24px;
+  height:24px;
+  fill:white;
+}
+
+/* Contact */
+.contact p{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.contact a{
+  color:var(--gold);
+  text-decoration:none;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#0b1220;
+  font-size:.9rem;
+  color:#94a3b8;
+}
+
+/* Fade-in animation */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all .8s ease;
+}
+
+.fade.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .hero h1{font-size:2.2rem}
+}
+
+/* Reduced motion */
+@media(prefers-reduced-motion:reduce){
+  *{
+    animation:none !important;
+    transition:none !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="container">
+    <h1>Ananda Syamin Saputra</h1>
+    <p>Elegant. Reflective. Strategically structured. A professional driven by depth, discipline, and intellectual clarity.</p>
+  </div>
+</section>
+
+<section class="container fade">
+<h2>Skills Matrix</h2>
+
+<details>
+<summary>ANALYTICAL & STRUCTURED THINKING</summary>
+<p>Mampu berpikir secara sistematis, memecah masalah menjadi bagian kecil, dan menyusun solusi secara terstruktur.</p>
+</details>
+
+<details>
+<summary>EMOTIONAL STABILITY</summary>
+<p>Menjaga ketenangan dalam tekanan dan mampu merespons situasi secara rasional.</p>
+</details>
+
+<details>
+<summary>PROBLEM SOLVING</summary>
+<p>Menganalisis akar permasalahan dan menentukan langkah efektif berbasis logika.</p>
+</details>
+
+<details>
+<summary>ADAPTABILITY & FAST LEARNER</summary>
+<p>Cepat beradaptasi dengan lingkungan baru serta menyerap pengetahuan dengan efisien.</p>
+</details>
+
+<details>
+<summary>COMMUNICATION SKILLS</summary>
+<p>Mampu menyampaikan ide secara jelas dan membangun diskusi konstruktif.</p>
+</details>
+
+<details>
+<summary>WORK ETHIC & DISCIPLINE</summary>
+<p>Disiplin tinggi, konsisten, dan bertanggung jawab dalam menyelesaikan tugas.</p>
+</details>
+
+<details>
+<summary>SELF-AWARENESS & MATURITY</summary>
+<p>Memiliki kesadaran diri yang kuat serta mampu mengevaluasi diri secara objektif.</p>
+</details>
+
+<details>
+<summary>LANGUAGE</summary>
+<p>Bahasa Indonesia (Native), Inggris (Basic–Intermediate).</p>
+</details>
+
+</section>
+
+<section class="container fade">
+<h2>Professional Experience</h2>
+
+<details>
+<summary>RIDER & BARISTA — RUTE KOPI</summary>
+<p>Mengelola operasional harian, pelayanan pelanggan, dan distribusi produk secara efisien.</p>
+</details>
+
+<details>
+<summary>ADMIN MARKETING — PERUM GPR KARAWANG</summary>
+<p>Mengelola administrasi pemasaran, database klien, dan koordinasi promosi.</p>
+</details>
+
+<details>
+<summary>SELLER — TIKTOK SHOP</summary>
+<p>Mengelola penjualan online, optimasi produk, dan komunikasi pelanggan.</p>
+</details>
+
+<details>
+<summary>ADMIN & FASILITATOR DISKUSI PSIKOLOGI DAN FILSAFAT (STOIKISME)</summary>
+<p>Mengelola diskusi intelektual dan memfasilitasi forum reflektif berbasis stoikisme.</p>
+</details>
+
+</section>
+
+<section class="container fade">
+<h2>Connect with Me</h2>
+<div class="social-links">
+<a href="#" aria-label="Instagram">
+<svg viewBox="0 0 24 24"><path d="M7 2C4 2 2 4 2 7v10c0 3 2 5 5 5h10c3 0 5-2 5-5V7c0-3-2-5-5-5H7zm5 5a5 5 0 110 10 5 5 0 010-10zm6-1a1 1 0 110 2 1 1 0 010-2z"/></svg>
+</a>
+<a href="#" aria-label="Facebook">
+<svg viewBox="0 0 24 24"><path d="M13 22v-8h3l1-4h-4V7c0-1 .3-2 2-2h2V1h-3c-4 0-6 2-6 6v3H5v4h3v8h5z"/></svg>
+</a>
+<a href="#" aria-label="Telegram">
+<svg viewBox="0 0 24 24"><path d="M9 18l-.4 3c.6 0 .8-.3 1.1-.6l2.6-2.5 5.4 4c1 .6 1.8.3 2-.9L23 3c.3-1.4-.5-2-1.5-1.6L1 9c-1.4.5-1.4 1.3-.2 1.7l5 1.6L19 5.5c.6-.4 1.1-.2.7.2"/></svg>
+</a>
+</div>
+</section>
+
+<section class="container contact fade">
+<h2>Contact Node</h2>
+<p>Email: <a href="mailto:anasya.saputra29@gmail.com">anasya.saputra29@gmail.com</a></p>
+<p>Telepon: 083163994562</p>
+<p>Lokasi: Medan, Indonesia</p>
+</section>
+
+<footer>
+© 2026 Ananda — Elegant Vibrant Professional Portfolio
+</footer>
+
+<script>
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+}
+});
+},{threshold:.2});
+
+document.querySelectorAll(".fade").forEach(el=>{
+observer.observe(el);
+});
+</script>
+
+</body>
+</html>
